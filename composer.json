@@ -1,7 +1,7 @@
 {
     "name": "se7enxweb/bccie",
     "description": "Exponential extension that exports the information collected by forms to CSV and SYLK (Excel) files: an admin dashboard, exports in the background, console commands and cronjob parts.",
-    "type": "ezpublish-legacy-extension",
+    "type": "exponential-extension",
     "keywords": [ "exponential", "exponential-extension", "information-collection", "cie", "csv", "sylk", "excel", "export", "report", "reports", "utf8" ],
     "homepage": "https://github.com/se7enxweb/bccie",
     "license": "GPL-2.0-or-later",
@@ -31,9 +31,10 @@
     "minimum-stability": "dev",
     "require": {
         "php": ">=8.0",
-        "se7enxweb/ezpublish-legacy-installer": "*"
+        "se7enxweb/exponential-legacy-installer": "^2.2.6"
     },
     "extra": {
+        "exponential-extension-name": "bccie",
         "ezpublish-legacy-extension-name": "bccie",
         "installer-name": "bccie"
     }
