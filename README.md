@@ -278,3 +278,5 @@ GNU General Public License v2.0 or (at your option) any later version. See [LICE
 BC CIE was written in 2006 by Mathias Vitalis, inspired by the CSV export module of Gabriel Ambuehl, and was
 developed and maintained by Brookins Consulting for eZ Publish, the system Exponential grew out of, until 2017.
 7x maintains it for Exponential. See [doc/CREDITS.md](doc/CREDITS.md).
+
+**Official status:** Officially Supported for Exponential 6.
